@@ -1,0 +1,15 @@
+{
+  "packageDirectories": [
+    {
+      "path": "force-app",
+      "default": true,
+      "package":"My2GPManaged",
+      "versionName":"V1.0.0",
+      "versionNumber":"1.0.0.NEXT"
+    }
+  ],
+  "name": "My2GPProjct2",
+  "namespace": "DemoMP",
+  "sfdcLoginUrl": "https://login.salesforce.com",
+  "sourceApiVersion": "66.0"
+}
