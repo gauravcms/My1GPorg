@@ -1,15 +1,22 @@
 {
   "packageDirectories": [
     {
+      "versionName": "ver 0.1",
+      "versionNumber": "0.1.0.NEXT",
       "path": "force-app",
       "default": true,
-      "package":"My2GPManaged",
-      "versionName":"V1.0.0",
-      "versionNumber":"1.0.0.NEXT"
+      "package": "My2GPManaged",
+      "versionDescription": ""
     }
   ],
   "name": "My2GPProjct2",
   "namespace": "DemoMP",
   "sfdcLoginUrl": "https://login.salesforce.com",
-  "sourceApiVersion": "66.0"
+  "sourceApiVersion": "66.0",
+  "packageAliases": {
+    "My2GPManaged": "0HogK0000002NrlSAE",
+    "My2GPManaged@0.1.0-1": "04tgK000000CUlVQAW",
+    "demoAcc": "0HogK0000002LunSAE",
+    "demoAcc@1.1.0-1-main": "04tgK000000CUqLQAW"
+  }
 }
